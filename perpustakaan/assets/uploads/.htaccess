@@ -1,5 +1,0 @@
-# Keamanan folder upload: jangan izinkan file script dijalankan
-Options -Indexes
-<FilesMatch "\.(php|phtml|phar|php\d|pl|py|cgi|sh)$">
-    Require all denied
-</FilesMatch>
